@@ -16,10 +16,6 @@
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 
-<!-- Replace 'anuraghazra' with your GitHub username -->
-[![gwils1414's GitHub stats](https://github-readme-stats.vercel.app/api?username=gwils1414&show_icons=true&theme=radical)](https://github.com/anuraghazra/github-readme-stats)
-
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=gwils1414&layout=compact&theme=radical)](https://github.com/gwils1414/github-readme-stats)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gwils1414/gwils1414/output/snake-dark.svg">
