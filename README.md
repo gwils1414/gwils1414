@@ -4,8 +4,6 @@
 
 **BIO**: A technologist with 7 YOE in Software | Data | AI Engineering, holding a B.S. in Information Systems Management and a M.S. in Data Science.
 
-![A cool coding GIF](https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExYTJkbzA1a3E0MGw1NjZzdm8zazluZ3o0cThncm04dDVvbmFrcTNjZSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/L1R1tvI9svkIWwpYqx/giphy.gif)
-
 
 - 🔭 I’m currently working on ...
 - 🌱 I’m currently learning ...
