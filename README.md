@@ -1,8 +1,10 @@
 <img src="assets/header.svg" alt="Garett Wilson: I build the data plumbing that decisions run on." width="100%">
 
-## Hi there I'm gwils1414
+**About**: A technologist with 7 YOE in Software | Data | AI Engineering, holding a B.S. in Information Systems Management and a M.S. in Data Science.
 
-**BIO**: A technologist with 7 YOE in Software | Data | AI Engineering, holding a B.S. in Information Systems Management and a M.S. in Data Science.
+**Personal Site**: [https://ex-libris.me]
+
+**Medium**: [https://medium.com/@gwils1414]
 
 
 - 🔭 I’m currently working on ...
