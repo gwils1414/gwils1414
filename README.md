@@ -1,3 +1,5 @@
+<img src="assets/header.svg" alt="Garett Wilson: I build the data plumbing that decisions run on." width="100%">
+
 ## Hi there I'm gwils1414
 
 **BIO**: A technologist with 7 YOE in Software | Data | AI Engineering, holding a B.S. in Information Systems Management and a M.S. in Data Science.
@@ -18,6 +20,11 @@
 [![gwils1414's GitHub stats](https://github-readme-stats.vercel.app/api?username=gwils1414&show_icons=true&theme=radical)](https://github.com/anuraghazra/github-readme-stats)
 
 [![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=gwils1414&layout=compact&theme=radical)](https://github.com/gwils1414/github-readme-stats)
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gwils1414/gwils1414/output/snake-dark.svg">
+  <img alt="A snake eating my GitHub contribution graph" src="https://raw.githubusercontent.com/gwils1414/gwils1414/output/snake-light.svg">
+</picture>
 
 
 **I work with:**
